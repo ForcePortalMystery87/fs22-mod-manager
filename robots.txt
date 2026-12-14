@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://forceportalmystery87.github.io/fs22-mod-manager/sitemap.xml
